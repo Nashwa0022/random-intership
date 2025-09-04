@@ -1,0 +1,666 @@
+{
+  "products": [
+    
+    {
+      "id": "1",
+      "title": "سرير مودرن خشب زان",
+      "image": "https://i.ibb.co/8nB4dX7S/bad1.jpg",
+      "price": 9500,
+      "priceAfterDiscount": 8800,
+      "description": "سرير مريح بتصميم عصري من خشب الزان الطبيعي مع تشطيب فاخر.",
+      "rating": 4.8,
+      "category": "bedrooms",
+      "model3d":"/3dmodels/bedroom.glb"
+    },
+    {
+      "id": "2",
+      "title": "دولاب جرار  ",
+      "image": "https://i.ibb.co/SwcgVkGh/image.jpg",
+      "price": 11500,
+      "priceAfterDiscount": 10300,
+      "description": "دولاب عصري يوفر مساحة تخزين كبيرة مع تصميم أنيق.",
+      "rating": 4.7,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "3",
+      "title": "تسريحة بمرايا وكرسي",
+      "image": "https://i.ibb.co/LhP9KDcD/Hairstyle.jpg",
+      "price": 3800,
+      "priceAfterDiscount": 3400,
+      "description": "تسريحة أنيقة بمرآة كبيرة وكرسي تنجيد فخم.",
+      "rating": 4.6,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "4",
+      "title": "كومود خشب طبيعي",
+      "image": "https://i.ibb.co/DHxxrrjw/Komod.jpg",
+      "price": 1700,
+      "priceAfterDiscount": 1500,
+      "description": "كومود جانبي كلاسيكي بتصميم عملي وخشب عالي الجودة.",
+      "rating": 4.5,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "5",
+      "title": "سرير مزدوج بظهر تنجيد",
+      "image": "https://i.ibb.co/W405rWXG/bad.webp",
+      "price": 10200,
+      "priceAfterDiscount": 9200,
+      "description": "سرير مزدوج فخم مع ظهر منجد بلون رمادي عصري.",
+      "rating": 4.9,
+      "category": "bedrooms",
+      "model3d": "/3dmodels/id5.glb"
+    },
+    {
+      "id": "6",
+      "title": "دولاب خشب بني",
+      "image": "https://i.ibb.co/nsWW0Hsz/image.jpg",
+      "price": 12800,
+      "priceAfterDiscount": 11600,
+      "description": "دولاب كبير يوفر مساحات تخزين متعددة وتنظيم مثالي.",
+      "rating": 4.8,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "7",
+      "title": "سرير أطفال مودرن فردي",
+      "image": "https://i.ibb.co/JRjmxnNt/image.jpg",
+      "price": 5800,
+      "priceAfterDiscount": 5200,
+      "description": "سرير فردي مناسب لغرف الشباب أو الأطفال بلون أبيض أنيق.",
+      "rating": 4.5,
+      "category": "bedrooms",
+      "model3d":"/3dmodels/bedroom2.glb"
+    },
+    {
+      "id": "8",
+      "title": "مرتبة طبية مقاس كبير",
+      "image": "https://i.ibb.co/jPcKSFB9/image.jpg",
+      "price": 3900,
+      "priceAfterDiscount": 3400,
+      "description": "مرتبة طبية مريحة لدعم الظهر والنوم الصحي.",
+      "rating": 4.7,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "9",
+      "title": "تسريحة مرايا مدورة",
+      "image": "https://i.ibb.co/zpgbrJY/image.webp",
+      "price": 4200,
+      "priceAfterDiscount": 3800,
+      "description": "تسريحة بتصميم أنثوي أنيق ومرايا دائرية مميزة.",
+      "rating": 4.6,
+      "category": "bedrooms",
+      "model3d":"/3dmodels/tasreeha.glb"
+    },
+    {
+      "id": "10",
+      "title": "كومود خشب بتصميم مودرن",
+      "image": "https://i.ibb.co/tP19XtJV/komod.webp",
+      "price": 1600,
+      "priceAfterDiscount": 1450,
+      "description": "كومود صغير الحجم وعملي مناسب لغرف النوم العصرية.",
+      "rating": 4.4,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "11",
+      "title": "سرير بأدراج تخزين",
+      "image": "https://i.ibb.co/JFzjyCSC/image.jpg",
+      "price": 8900,
+      "priceAfterDiscount": 8200,
+      "description": "سرير عملي مزود بأدراج جانبية لتوفير مساحة التخزين.",
+      "rating": 4.8,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "12",
+      "title": "دولاب بمرآة سحاب",
+      "image": "https://i.ibb.co/wrNvsb8d/image.jpg",
+      "price": 9900,
+      "priceAfterDiscount": 9000,
+      "description": "دولاب أنيق مع مرايا وسحاب سهل الاستخدام.",
+      "rating": 4.6,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "13",
+      "title": "تسريحة صغيرة خشب أبيض",
+      "image": "https://i.ibb.co/nWmvyHz/image.jpg",
+      "price": 2600,
+      "priceAfterDiscount": 2300,
+      "description": "تسريحة صغيرة وأنيقة مناسبة للمساحات الضيقة.",
+      "rating": 4.5,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "14",
+      "title": "طاولة زينة مودرن",
+      "image": "https://i.ibb.co/5gPk90M9/image.jpg",
+      "price": 3100,
+      "priceAfterDiscount": 2900,
+      "description": "طاولة زينة مودرن بتصميم أنيق وعصري.",
+      "rating": 4.4,
+      "category": "bedrooms",
+      "model3d":null
+    },
+    {
+      "id": "15",
+      "title": "ركنة L رمادي مودرن",
+      "image": "https://i.ibb.co/whtGrwr2/L.webp",
+      "price": 12000,
+      "priceAfterDiscount": 10900,
+      "description": "ركنة مريحة بتنجيد عالي الجودة وتصميم أنيق.",
+      "rating": 4.7,
+      "category": "livingroom",
+      "model3d": "/3dmodels/id15.glb"
+    },
+    {
+      "id": "16",
+      "title": "ترابيزة قهوة خشب طبيعي",
+      "image": "https://i.ibb.co/Fq5Ybygg/image.jpg",
+      "price": 2800,
+      "priceAfterDiscount": 2400,
+      "description": "ترابيزة قهوة أنيقة وعملية بتصميم عصري.",
+      "rating": 4.6,
+      "category": "livingroom",
+      "model3d":null
+    },
+    {
+      "id": "17",
+      "title": "مكتبة حائط خشب بني",
+      "image": "https://i.ibb.co/Z1LxwQcG/image.jpg",
+      "price": 4100,
+      "priceAfterDiscount": 3700,
+      "description": "مكتبة حائط لتخزين الكتب والتحف بشكل أنيق.",
+      "rating": 4.5,
+      "category": "livingroom",
+      "model3d":null
+    },
+    {
+      "id": "18",
+      "title": "كنبة 3 مقاعد كابتونيه",
+      "image": "https://i.ibb.co/wNcy4cJq/3.jpg",
+      "price": 9800,
+      "priceAfterDiscount": 9100,
+      "description": "كنبة مريحة بتصميم كابتونيه مميز وألوان جذابة.",
+      "rating": 4.8,
+      "category": "livingroom",
+      "model3d":null
+    },
+    {
+      "id": "19",
+      "title": "وحدة تلفزيون خشب أبيض",
+      "image": "https://i.ibb.co/xQDfVcV/image.jpg",
+      "price": 3300,
+      "priceAfterDiscount": 2900,
+      "description": "وحدة تلفزيون أنيقة بتصميم بسيط ومساحة تخزين.",
+      "rating": 4.6,
+      "category": "livingroom",
+      "model3d": "/3dmodels/id19.glb"
+    },
+    {
+      "id": "20",
+      "title": "كرسي مفرد مودرن",
+      "image": "https://i.ibb.co/Xrwr1nf8/image.jpg",
+      "price": 2200,
+      "priceAfterDiscount": 1900,
+      "description": "كرسي مريح وأنيق للمساحات الصغيرة.",
+      "rating": 4.4,
+      "category": "livingroom",
+      "model3d":null
+    },
+    {
+      "id": "21",
+      "title": "طاولة تلفزيون خشب بني",
+      "image": "https://i.ibb.co/67R58n9Q/image.jpg",
+      "price": 3000,
+      "priceAfterDiscount": 2600,
+      "description": "تصميم كلاسيكي أنيق مع مساحات تخزين جانبية.",
+      "rating": 4.5,
+      "category": "livingroom",
+      "model3d":null
+    },
+
+      {
+      "id": "22",
+      "title": "سرير أطفال بدورين مع سلم",
+      "image": "https://i.ibb.co/8D9HCPBL/image.jpg",
+      "price": 9800,
+      "priceAfterDiscount": 9100,
+      "description": "سرير عملي وآمن للأطفال بدورين مع سلم ومكان تخزين.",
+      "rating": 4.9,
+      "category": "kids",
+      "model3d": "/3dmodels/id22.glb"
+    },
+    {
+      "id": "23",
+      "title": "مكتب مذاكرة للأطفال",
+      "image": "https://i.ibb.co/ynj6pSmB/71y54f-WVXXL-AC-SX679.jpg",
+      "price": 1900,
+      "priceAfterDiscount": 1700,
+      "description": "مكتب صغير للأطفال مع أرفف لتخزين الأدوات المدرسية.",
+      "rating": 4.6,
+      "category": "kids",
+      "model3d": "/3dmodels/id23.glb"
+    },
+ 
+    {
+      "id": "25",
+      "title": "سرير أطفال خشب أبيض",
+      "image": "https://i.ibb.co/tT71KHyG/image.jpg",
+      "price": 5800,
+      "priceAfterDiscount": 5100,
+      "description": "سرير فردي مناسب للأطفال بلون أبيض وتصميم بسيط.",
+      "rating": 4.5,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+      "id": "26",
+      "title": "دولاب أطفال برسومات كرتونية",
+      "image": "https://i.ibb.co/fYm4MhNh/image.jpg",
+      "price": 4900,
+      "priceAfterDiscount": 4400,
+      "description": "دولاب ملابس ملون برسومات محببة للأطفال.",
+      "rating": 4.6,
+      "category": "kids",
+      "model3d":"/3dmodels/Children's wardrobe.glb"
+    },
+  
+    {
+      "id": "28",
+      "title": "ترابيزة لعب للأطفال",
+      "image": "https://i.ibb.co/gbfT2ct9/image.jpg",
+      "price": 1200,
+      "priceAfterDiscount": 1000,
+      "description": "ترابيزة صغيرة متعددة الاستخدامات للألعاب أو الدراسة.",
+      "rating": 4.5,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+      "id": "29",
+      "title": "سرير أطفال على شكل سيارة",
+      "image": "https://i.ibb.co/39DCWBFq/image.webp",
+      "price": 6900,
+      "priceAfterDiscount": 6400,
+      "description": "سرير بتصميم ممتع يشبه السيارة للأطفال محبي السباقات.",
+      "rating": 4.9,
+      "category": "kids",
+      "model3d":"/3dmodels/badchild2.glb"
+    },
+    {
+      "id": "30",
+      "title": "رفوف كتب للأطفال",
+      "image": "https://i.ibb.co/r2yQcgxq/image.jpg",
+      "price": 1500,
+      "priceAfterDiscount": 1350,
+      "description": "وحدة تخزين كتب صغيرة بارتفاع مناسب للأطفال.",
+      "rating": 4.4,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+      "id": "31",
+      "title": "مكتبة أطفال خشب MDF",
+      "image": "https://i.ibb.co/dwGRQ6YG/MDF.jpg",
+      "price": 2200,
+      "priceAfterDiscount": 1900,
+      "description": "مكتبة صغيرة بأرفف مناسبة للقصص والألعاب.",
+      "rating": 4.6,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+      "id": "32",
+      "title": "سرير أطفال بدورين مع مكتب",
+      "image": "https://i.ibb.co/hp3zJ5W/image.jpg",
+      "price": 11500,
+      "priceAfterDiscount": 10200,
+      "description": "تصميم عملي يجمع بين السرير والمكتب في مساحة واحدة.",
+      "rating": 4.8,
+      "category": "kids",
+      "model3d":null
+    },
+   
+    {
+      "id": "34",
+      "title": "دولاب أطفال صغير الحجم",
+      "image": "https://i.ibb.co/N2nnFMp2/4f34e3a9-74f6-4e4f-af0e-cd5fcc007099.jpg",
+      "price": 2900,
+      "priceAfterDiscount": 2600,
+      "description": "دولاب صغير الحجم مناسب للمساحات الضيقة.",
+      "rating": 4.5,
+      "category": "kids",
+      "model3d":"/3dmodels/Smallcupboard.glb"
+    },
+
+    {
+      "id": "35",
+      "title": "وحدة تخزين مودرن متعددة الاستخدام",
+      "image": "https://i.ibb.co/fdP4vGms/image.jpg",
+      "price": 2700,
+      "priceAfterDiscount": 2400,
+      "description": "وحدة تخزين تصلح لغرف الأطفال أو المعيشة.",
+      "rating": 4.4,
+      "category": "kids",
+      "model3d":null
+    },
+  
+    {
+      "id": "37",
+      "title": "كرسي هزاز للأطفال",
+      "image": "https://i.ibb.co/b9YzZh2/image.jpg",
+      "price": 950,
+      "priceAfterDiscount": 850,
+      "description": "كرسي هزاز ممتع وآمن للأطفال.",
+      "rating": 4.3,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+      "id": "38",
+      "title": "سرير أطفال تصميم أميرة",
+      "image": "https://i.ibb.co/zh2ncrmb/image.jpg",
+      "price": 7900,
+      "priceAfterDiscount": 7100,
+      "description": "سرير للبنات بتصميم أنثوي ملكي وجذاب.",
+      "rating": 4.9,
+      "category": "kids",
+      "model3d":"/3dmodels/badchild.glb"
+    },
+ 
+    {
+      "id": "40",
+      "title": "ترابيزة للأطفال",
+      "image": "https://i.ibb.co/LdH2s4KY/image.jpg",
+      "price": 1200,
+      "priceAfterDiscount": 1050,
+      "description": "ترابيزة آمنة ومستديرة بتصميم يناسب الأطفال.",
+      "rating": 4.4,
+      "category": "kids",
+      "model3d":null
+    },
+    {
+    "id": "41",
+    "title": "باب مودرن مع زجاج",
+    "price": 9500,
+    "priceAfterDiscount": 8500,
+    "rating": 4.7,
+    "description": "باب خشب مودرن بتصميم أنيق مع زجاج عازل للرؤية والضوضاء، يناسب الشقق العصرية.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1537199322506-85bfd51c0601?q=80&w=691&auto=format&fit=crop",
+    "model3d": "/3dmodels/id41.glb"
+  },
+
+  {
+    "id": "42",
+    "title": "باب خشب زان فاخر",
+    "price": 12000,
+    "priceAfterDiscount": 10500,
+    "rating": 4.9,
+    "description": "باب فاخر من خشب الزان الطبيعي، متين ومقاوم للرطوبة، مثالي للفلل والمكاتب.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1561111283-8eff0e921cf6?q=80&w=735&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "43",
+    "title": "باب خشب أسود مودرن",
+    "price": 11500,
+    "priceAfterDiscount": 9900,
+    "rating": 4.8,
+    "description": "باب باللون الأسود الجذاب بتصميم عصري يضيف لمسة فخامة للديكور الداخلي.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1611542088644-ca501c5653c1?q=80&w=687&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "44",
+    "title": "باب خشب أصفر عصري",
+    "price": 8700,
+    "priceAfterDiscount": 7600,
+    "rating": 4.6,
+    "description": "باب خشبي باللون الأصفر العصري يضيف حيوية وإشراقة للمكان.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1546728682-0b16cf85b8de?q=80&w=631&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "45",
+    "title": "باب كلاسيك أزرق",
+    "price": 7800,
+    "priceAfterDiscount": 6900,
+    "rating": 4.5,
+    "description": "باب كلاسيكي باللون الأزرق الداكن، يجمع بين الأصالة والجمال الكلاسيكي.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1577670552647-6ce12a463e7d?q=80&w=735&auto=format&fit=crop",
+    "model3d":null
+  },
+
+{
+    "id": "46",
+    "title": "باب خشب بيج فاتح",
+    "price": 8400,
+    "priceAfterDiscount": 7300,
+    "rating": 4.4,
+    "description": "باب خشبي أنيق باللون البيج الفاتح، يمنح المكان إضاءة طبيعية وشعور بالراحة.",
+    "category": "doors",
+    "image": "https://plus.unsplash.com/premium_photo-1676321046448-e491b205c21c?q=80&w=1974&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "47",
+    "title": "باب خشب سماوي تراث",
+    "price": 8200,
+    "priceAfterDiscount": 7100,
+    "rating": 4.3,
+    "description": "باب بتصميم تراثي مميز باللون السماوي، يضيف لمسة كلاسيكية جذابة.",
+    "category": "doors",
+    "image": "https://plus.unsplash.com/premium_photo-1677833638083-6e5138b718c4?q=80&w=687&auto=format&fit=crop",
+    "model3d":null
+  },
+
+{
+    "id": "48",
+    "title": "باب خشب برتقالي فاتح",
+    "price": 7600,
+    "priceAfterDiscount": 6700,
+    "rating": 4.2,
+    "description": "باب برتقالي عصري يضفي لمسة دفء وحيوية لديكور المنزل.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1544518630-8649eadc9acc?q=80&w=687&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "49",
+    "title": "باب خشب أحمر كلاسيك",
+    "price": 8000,
+    "priceAfterDiscount": 6900,
+    "rating": 4.1,
+    "description": "باب كلاسيكي أنيق باللون الأحمر الداكن، يناسب الطراز الكلاسيكي الفخم.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1541112455343-efc2c954558f?q=80&w=687&auto=format&fit=crop",
+    "model3d":null
+  },
+  {
+    "id": "50",
+    "title": "باب أبيض مودرن",
+    "price": 9000,
+    "priceAfterDiscount": 7800,
+    "rating": 4.8,
+    "description": "باب أبيض أنيق بتصميم عصري، يناسب جميع الديكورات الحديثة.",
+    "category": "doors",
+    "image": "https://images.unsplash.com/photo-1513492503952-08111373606b?q=80&w=687&auto=format&fit=crop",
+    "model3d":null
+  },
+
+{
+    "id": "51",
+    "title": "مكتب خشب مودرن",
+    "price": 7200,
+    "priceAfterDiscount": 6400,
+    "rating": 4.6,
+    "description": "مكتب خشب مودرن عملي بتصميم بسيط يناسب غرف المكاتب والدراسة.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/9b/c4/e3/9bc4e3e8e17e2de2394ed47399f5c3a5.jpg",
+    "model3d": "/3dmodels/id51.glb"
+  },
+  {
+    "id": "52",
+    "title": "مكتب خشب ذهبي",
+    "price": 8900,
+    "priceAfterDiscount": 7700,
+    "rating": 4.7,
+    "description": "مكتب خشبي مطلي باللون الذهبي الفاخر لإطلالة مميزة في مكان العمل.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/81/bf/a0/81bfa009cfee6940660091779a053434.jpg",
+    "model3d": "/3dmodels/id52.glb"
+  },
+  {
+    "id": "53",
+    "title": "مكتب خشب أبيض مودرن",
+    "price": 10500,
+    "priceAfterDiscount": 9400,
+    "rating": 4.8,
+    "description": "مكتب عصري باللون الأبيض مع لمسات أنيقة، مناسب للمساحات الصغيرة والكبيرة.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/2c/4c/94/2c4c9443b150440beda721080e8b6528.jpg",
+    "model3d": "/3dmodels/id53.glb"
+  },
+  {
+    "id": "54",
+    "title": "مكتب خشب عصري",
+    "price": 6600,
+    "priceAfterDiscount": 5900,
+    "rating": 4.5,
+    "description": "مكتب خشبي بتصميم عصري عملي وخفيف الوزن يناسب الاستخدام اليومي.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/1200x/24/de/73/24de733959ee9a617865bdb22d23bb0a.jpg",
+    "model3d":null
+  },
+  {
+    "id": "55",
+    "title": "مكتب حديث بني",
+    "price": 7000,
+    "priceAfterDiscount": 6200,
+    "rating": 4.4,
+    "description": "مكتب خشب بني بلون طبيعي يضيف لمسة دفء وأصالة للغرفة.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/00/a1/2b/00a12b359e05659225535bb35b25ae5e.jpg",
+    "model3d":null
+  },
+  {
+    "id": "56",
+    "title": "مكتب خشب بيج فاتح",
+    "price": 7500,
+    "priceAfterDiscount": 6600,
+    "rating": 4.3,
+    "description": "مكتب خشب باللون البيج الفاتح يضفي لمسة راقية ومريحة للديكور.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/00/51/de/0051defbc705c542bbb9aee7703f162d.jpg",
+    "model3d":null
+  },
+  {
+    "id": "57",
+    "title": "مكتب خشب بني وأبيض",
+    "price": 8200,
+    "priceAfterDiscount": 7300,
+    "rating": 4.6,
+    "description": "مكتب مزدوج الألوان يجمع بين البني والأبيض لإطلالة عصرية أنيقة.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/70/b8/d9/70b8d97899e02c28d7c4b0a49829c2ac.jpg",
+    "model3d":null
+  },
+  {
+    "id": "58",
+    "title": "مكتب خشب كلاسيك",
+    "price": 6400,
+    "priceAfterDiscount": 5700,
+    "rating": 4.2,
+    "description": "مكتب خشبي كلاسيكي بتصميم تقليدي متين يناسب الاستخدام الطويل.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/1200x/73/93/53/739353ade2796728b1b6f57a9923c5f9.jpg",
+    "model3d":null
+  },
+  {
+    "id": "59",
+    "title": "مكتب خشب قديم",
+    "price": 5800,
+    "priceAfterDiscount": 5100,
+    "rating": 4.0,
+    "description": "مكتب خشب بتصميم قديم كلاسيكي لمحبي الطراز العتيق.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/4e/9c/c7/4e9cc74220dbf2d9907f45a408314346.jpg",
+    "model3d":null
+  },
+  {
+    "id": "60",
+    "title": "مكتب أبيض مودرن",
+    "price": 9800,
+    "priceAfterDiscount": 8700,
+    "rating": 4.7,
+    "description": "مكتب أبيض أنيق مع تصميم حديث يناسب بيئات العمل العصرية.",
+    "category": "offices",
+    "image": "https://i.pinimg.com/736x/03/ae/b4/03aeb44134887685a48004f1befbfe5f.jpg",
+    "model3d":null
+  }
+  ],
+  "categories": [
+    {
+        "_id" : "cat1",
+        "name": "غرف النوم",
+        "image": "/Bedroom.jpg",
+        "slug": "bedrooms"
+      },
+      {
+        "_id": "cat2",
+        "name": "غرف السفرة",
+        "image": "/dining.jpeg",
+        "slug": "dining"
+      },
+      {
+        "_id": "cat3",
+        "name": "غرف المعيشة",
+        "image": "/livingroom.jpeg",
+        "slug": "livingroom"
+      },
+      {
+        "_id": "cat4",
+        "name": "دواليب",
+        "image": "/download.jpeg",
+        "slug": "wardrobes"
+      },
+      {
+        "_id": "cat5",
+        "name": "غرفة نوم أطفال",
+        "image": "/kids-bedroom.jpeg",
+        "slug": "kids"
+      },
+      {
+        "_id": "cat6",
+        "name": "أبواب مودرن",
+        "image": "/doors.png",
+        "slug": "doors"
+      },
+      {
+        "_id": "cat7",
+        "name": "مكاتب مودرن",
+        "image": "/office.jpg",
+        "slug": "offices"
+      }
+  ]
+}
+

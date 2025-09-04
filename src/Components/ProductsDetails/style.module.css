@@ -1,0 +1,35 @@
+/* .customhover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 1rem;
+}
+
+.customhover:hover
+ {
+  transform: scale(1.03);
+   border: 2px solid rgba(59, 130, 246, 0.3);
+  cursor: pointer;
+  border-color: rgba(235, 68, 149, 0.3);
+  box-shadow: 0 10px 24px rgba(164, 61, 125, 0.2);
+} */
+button.backbtn,
+button.cartbutton,
+Link.customhover
+ {
+  background: burlywood;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+  box-shadow: 0 2px 8px #0002;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button.backbtn:hover,
+button.cartbutton:hover,
+Link.customhover
+ {
+  background: rgb(151, 113, 63);
+  color: white;
+}

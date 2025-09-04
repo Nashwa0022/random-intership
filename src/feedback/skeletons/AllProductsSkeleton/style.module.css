@@ -1,0 +1,31 @@
+.skeleton_box {
+  background-color: #ddd;
+  height: 200px;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton_text {
+  background-color: #ddd;
+  border-radius: 4px;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton_circle {
+  background-color: #ccc;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    background-color: #eee;
+  }
+  50% {
+    background-color: #ddd;
+  }
+  100% {
+    background-color: #eee;
+  }
+}

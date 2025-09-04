@@ -1,0 +1,16 @@
+ .container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    flex-direction: column;
+    gap: 80px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 5px;
+        gap: 15px;
+    }
+}

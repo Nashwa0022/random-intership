@@ -1,0 +1,27 @@
+.dir{
+  direction: rtl;
+}
+.footer_link {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: block;
+  padding: 5px 0;
+}
+
+.footer_link:hover {
+  color: #00aced !important;
+  transform: translateX(5px);
+  text-decoration: underline;
+}
+
+.social_icon {
+  color: white;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social_icon:hover {
+  color: #00aced;
+  transform: scale(1.4);
+}

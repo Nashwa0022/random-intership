@@ -1,0 +1,47 @@
+.btns button {
+    min-width: 250px;
+    height: 40px;
+    font-weight: 700;
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.productCard {
+    width: 100%;
+
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+    .cardContainer {
+        padding: 0 10px;
+        gap: 15px;
+    }
+    
+    .btns button {
+        min-width: unset;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Small tablet*/
+@media (min-width: 576px) and (max-width: 991px) {
+    .cardContainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .cardContainer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+

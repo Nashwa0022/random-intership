@@ -1,0 +1,197 @@
+/* Sign&zLogin */
+body {
+  direction: rtl;
+  text-align: right;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-container {
+  direction: rtl;
+  text-align: right;
+  max-width: 400px;
+  margin: 60px auto;
+  margin-top: 100px;
+
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  color: #5a3e2b;
+  margin-bottom: 20px;
+}
+
+.form-field {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-field input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.submit-btn,
+.logout-btn {
+  width: 100%;
+  background-color: #8b5e3c;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover,
+.logout-btn:hover {
+  background-color: #44260e;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link a {
+  color: #8b5e3c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Sign نوع الحساب */
+.role-choice {
+  margin-bottom: 20px;
+}
+
+.role-options {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.role-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f7f2ec;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d3c7bd;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+  color: #5a3e2b;
+}
+
+.role-options label:hover {
+  background-color: #f0e7df;
+}
+
+.role-options input[type="radio"] {
+  accent-color: #8b5e3c;
+  width: 18px;
+  height: 18px;
+}
+
+/* داش بورد */
+.dashboard-container {
+  max-width: 600px;
+  margin: 100px auto;
+  background-color: #fff;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container h1 {
+  color: #5a3e2b;
+}
+
+.dashboard-container p {
+  margin: 10px 0 30px;
+  color: #666;
+}
+
+
+
+/* اللينك والبوكس  */
+.remember-forforgot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-top: 15px;
+  margin-bottom: 11px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #5a3e2b;
+  font-weight: 500;
+}
+
+.remember-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #8b5e3c;
+  cursor: pointer;
+}
+
+.remember-forforgot a {
+  color: #8b5e3c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.remember-forforgot a:hover {
+  text-decoration: underline;
+}
+
+
+/* زرار الفيد باك */
+.feedback-link-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.feedback-button {
+  background-color: #8b5e3c;
+  width: 100%;
+  color: white;
+  padding: 12px 1px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+.feedback-button:hover {
+  background-color: #44260e;
+}

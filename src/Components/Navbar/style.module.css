@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.navbar {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #333;
+  text-decoration: none;
+  outline: none;
+}
+
+.toggler {
+  border: none;
+}
+
+/* Ahmed Emad : Active navbar */
+.navLink {
+  border-radius: 6px;
+  position: relative;
+}
+
+/* تنسيقات الخط  */
+.navLink::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -4px;
+  left: 50%;
+  background: #d18d70;
+  transition: width 0.45s ease, left 0.45s ease;
+}
+
+/* لون خلفية */
+.navLink:hover {
+  background: #e2d9d5;
+}
+
+/* تنسيقات الخط لمنع انحراف الخط الي اليسار */
+.navLink:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* ahmed : end Active navbar */
+.searchBtn {
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.authBtn {
+  font-weight: 500;
+  padding: 5px 12px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 992px) {
+  .navLink {
+    width: 100%;
+    text-align: start;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 8px 0;
+    font-weight: 500;
+    color: #333 !important;
+    transition: all 0.3s;
+  }
+
+  .navLink:hover {
+    background-color: #e2e6ea;
+    color: #0d6efd !important;
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 992px) {
+  .navLink {
+    font-size: 0.85rem;
+    padding: 6px 8px;
+    margin-inline: 4px;
+    white-space: nowrap;
+  }
+
+  .authBtn {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+}

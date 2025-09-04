@@ -1,0 +1,9 @@
+.link{
+    color: #454545; 
+    text-decoration: none;   
+    transition: 0.2s;
+}
+
+.link:hover {
+    color: #6FD52F;
+}

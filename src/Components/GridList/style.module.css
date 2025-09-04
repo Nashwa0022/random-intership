@@ -1,0 +1,179 @@
+/* .product_card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px #0001;
+  overflow: hidden;
+  transition: all 0.3s
+}
+
+
+
+.image_container {
+  position: relative;
+  overflow: hidden;
+}
+
+.image_container img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+  transition: 0.3s ease;
+}
+
+.hover_buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 5;
+  transition: opacity 0.3s ease;
+}
+
+.image_container:hover .hover_buttons {
+  opacity: 1;
+}
+
+.hover_btn {
+  background: burlywood;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 15px;
+  box-shadow: 0 2px 8px #0002;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.hover_btn:hover {
+  background: rgb(151, 113, 63);
+  color: white;
+}
+
+.discount_badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #001d4c;
+  color: white;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+} */
+
+.color_circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+
+
+.cartIcon:hover{
+  background-color: #a6887e90 !important;
+}
+.card {
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.card img {
+  transition: .3s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+
+.detailBtn {
+  background: #a17c6f !important;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+.detailBtn:hover {
+  background: #735244 !important;
+
+}
+.card:hover .detailBtn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cartIcon {
+  width: 45px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  font-size: 22px;
+  background-color: #906758;
+  color: #fff;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.3s ease;
+}
+
+.card:hover .cartIcon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/*
+@media (min-width: 992px) {
+  .overlay {
+    display: block;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 16px;
+  }
+
+  .image_container:hover .overlay {
+    opacity: 1;
+  }
+
+  .hover_buttons {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .image_container:hover .hover_buttons {
+    opacity: 1;
+  }
+} 
+
+ */

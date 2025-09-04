@@ -1,0 +1,21 @@
+.searchInput{
+    width: 200px;
+    transition: width 0.3s ease;
+}
+
+
+
+
+@media (max-width:1400px){
+    .searchInput{
+        width: 100px;
+    }
+}
+
+@media (max-width:990px){
+    .searchInput{
+        width: 200px;
+    }
+}
+
+
